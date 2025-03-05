@@ -11,7 +11,7 @@
 ---
 
 ## 🎯 Tema do Semestre  
-**Produto sem Contexto** – Baseado na Matriz de Competências do semestre  
+
 - CRUD Web  
 - Requisitos não funcionais (Linguagem OO, BD Relacional)  
 
